@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sabbir Hossain</title>
+<meta name="claude:search" content="Academic homepage of Sabbir Hossain, an Electronics and Telecommunication Engineering undergraduate researcher at CUET working on lightweight, explainable deep learning for biomedical signals and images. Lists research interests including brain–computer interfaces, an accepted IEEE ICREST 2027 paper and manuscripts under review, research projects, education, experience, skills and contact details. A restrained serif layout in black and burnt orange on white with an ECG and EEG figure, in the style of a researcher profile or online CV.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121212);--ink:light-dark(#111111,#ececec);--mute:light-dark(#555555,#a8a8a8);
+--acc:light-dark(#b4460c,#f39a62);--red:light-dark(#b4460c,#f39a62);--org:light-dark(#d9651c,#f39a62);--rule:light-dark(#e2e2e2,#2b2b2b);
+--soft:light-dark(#f7f7f7,#1a1a1a);--grid:light-dark(#e9e9e9,#262626)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:Literata,Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+p{margin:0 0 12px}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto}
+
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;align-items:center;gap:16px}
+nav b{font-family:Literata,Georgia,serif;font-weight:600;font-size:17px;margin-right:auto;white-space:nowrap}
+.links{display:flex;overflow-x:auto}
+.links a{flex:none;color:var(--mute);padding:16px 11px;font-size:14.5px}
+.links a:hover{color:var(--ink);text-decoration:none}
+@media(max-width:720px){nav b{display:none}.links{mask-image:linear-gradient(90deg,#000 85%,transparent);-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:24px}}
+
+header{padding-block:clamp(40px,6vw,80px);border-bottom:1px solid var(--rule)}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+@media(max-width:880px){header .wrap{grid-template-columns:minmax(0,1fr)}}
+h1{font-size:clamp(38px,5vw,52px);line-height:1.05;margin-bottom:10px}
+.title{font-size:17px;font-weight:500;margin-bottom:2px}
+.aff{color:var(--mute);margin-bottom:22px}
+.bio{max-width:36em}
+.contacts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--rule);border-radius:4px;color:var(--ink);font-size:15px;font-weight:500;background:var(--bg)}
+.btn:hover{border-color:var(--acc);text-decoration:none}
+.btn.p{background:var(--acc);border-color:var(--acc);color:var(--bg)}
+.btn svg{width:17px;height:17px;flex:none}
+figure{margin:0}
+.plate{border:1px solid var(--rule);background:var(--soft);padding:14px}
+.plate svg{display:block;width:100%;height:auto}
+svg text{font-family:Inter,system-ui,sans-serif;fill:var(--mute)}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:10px;line-height:1.5}
+
+section{padding-block:clamp(36px,5vw,60px);border-bottom:1px solid var(--rule)}
+section .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:16px clamp(24px,4vw,56px)}
+@media(max-width:760px){section .wrap{grid-template-columns:minmax(0,1fr)}}
+h2{font-size:24px;color:var(--acc)}
+h3{font-size:18px;line-height:1.35}
+.sub{color:var(--mute);font-size:15px}
+
+.int{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 32px}
+@media(max-width:600px){.int{grid-template-columns:minmax(0,1fr)}}
+.int div{border-top:2px solid var(--org);padding-top:12px}
+.int h3{margin-bottom:6px}
+.int p{font-size:15px;color:var(--mute);margin:0}
+
+.pub{display:grid;grid-template-columns:32px minmax(0,1fr);gap:0 12px;padding-block:16px;border-top:1px solid var(--rule)}
+.pub:first-child{border-top:0;padding-top:0}
+.pub .i{color:var(--mute);font-variant-numeric:tabular-nums}
+.pub h3{font-size:17px}
+.pub .au{font-size:15px;margin-top:4px}
+.pub .au b{font-weight:600}
+.pub .ve{font-size:15px;color:var(--mute);margin-top:2px}
+.pub .ve i{font-style:italic}
+.st{display:inline-block;margin-top:8px;font-size:13px;font-weight:500;color:var(--red)}
+.st.ok{color:var(--bg);background:var(--acc);padding:1px 9px;border-radius:3px}
+.note{font-size:14px;color:var(--mute);margin-top:12px}
+
+.ent{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 24px;padding-block:16px;border-top:1px solid var(--rule)}
+.ent:first-child{border-top:0;padding-top:0}
+.ent .dt{color:var(--mute);font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ent .org{grid-column:1/-1;color:var(--mute);font-size:15px}
+.ent ul{grid-column:1/-1;margin:8px 0 0;padding-left:20px}
+.ent li{margin-bottom:4px}
+@media(max-width:520px){.ent{grid-template-columns:minmax(0,1fr)}.ent .dt{grid-row:2}}
+
+dl{margin:0;display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:0}
+dt,dd{padding:11px 0;border-top:1px solid var(--rule);margin:0}
+dt:first-of-type,dd:first-of-type{border-top:0;padding-top:0}
+dt{font-weight:600;font-size:15px;padding-right:16px}
+dd{font-size:15px;color:var(--mute)}
+@media(max-width:560px){dl{grid-template-columns:minmax(0,1fr)}dd{border-top:0;padding-top:0}}
+
+.cl{list-style:none;margin:0;padding:0}
+.cl li{display:grid;grid-template-columns:minmax(0,120px) minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--rule)}
+.cl li:first-child{border-top:0;padding-top:0}
+.cl span{color:var(--mute);font-size:15px}
+.cl a,.cl em{overflow-wrap:anywhere;font-style:normal}
+@media(max-width:480px){.cl li{grid-template-columns:minmax(0,1fr);gap:2px}}
+footer{padding-block:24px;font-size:14px;color:var(--mute)}
+</style>
+</head>
+<body>
+
+<nav class="pad" aria-label="Main">
+  <div class="wrap">
+    <b>Sabbir Hossain</b>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#publications">Publications</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="pad">
+  <div class="wrap">
+    <div>
+      <h1>Sabbir Hossain</h1>
+      <div class="title">Undergraduate Researcher, Electronics &amp; Telecommunication Engineering</div>
+      <div class="aff">Chittagong University of Engineering &amp; Technology (CUET), Bangladesh</div>
+      <p class="bio">My research develops lightweight and explainable deep learning models for biomedical signals and images, including ECG, EEG and histopathology, and in EEG-based brain–computer interfaces, with a focus on methods suited to low-power, embedded deployment.</p>
+      <p class="bio">My work includes a paper accepted at IEEE ICREST 2027 and three further manuscripts under journal and conference review, prepared under faculty supervision and in collaboration with researchers at the University of Texas at Austin.</p>
+      <div class="contacts">
+        <a class="btn p" href="mailto:u2308002@student.cuet.ac.bd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
+        <a class="btn" href="https://www.linkedin.com/in/sabbir-hossain001"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>LinkedIn</a>
+        <a class="btn" href="https://scholar.google.com/citations?user=RQjhTwEAAAAJ&amp;hl=en"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1 10l11 7 9-5.73V17h2v-7z"/><path d="M5 13.2V17c0 1.66 3.13 3 7 3s7-1.34 7-3v-3.8l-7 4.46z"/></svg>Google Scholar</a>
+        <a class="btn" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7669109"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h6"/></svg>SSRN preprint</a>
+      </div>
+    </div>
+    <figure>
+      <div class="plate">
+        <svg viewBox="0 0 600 340" role="img" aria-label="Figure with a single-lead ECG trace and three EEG channels on a fine grid">
+          <defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="var(--grid)"/></pattern></defs>
+          <rect width="600" height="340" fill="url(#g)"/>
+          <text x="10" y="24" font-size="19" font-weight="600">(a) Single-lead ECG</text>
+          <path id="ecg" fill="none" stroke="var(--org)" stroke-width="2.2" stroke-linejoin="round"/>
+          <line x1="224" y1="60" x2="290" y2="38" stroke="var(--mute)"/>
+          <circle cx="224" cy="60" r="3" fill="var(--mute)"/>
+          <text x="294" y="42" font-size="18">R peak</text>
+          <text x="10" y="178" font-size="19" font-weight="600">(b) EEG</text>
+          <text x="10" y="216" font-size="17">Fz</text>
+          <text x="10" y="262" font-size="17">Cz</text>
+          <text x="10" y="308" font-size="17">Pz</text>
+          <path id="e1" fill="none" stroke="var(--ink)" stroke-width="1.6"/>
+          <path id="e2" fill="none" stroke="var(--ink)" stroke-width="1.6"/>
+          <path id="e3" fill="none" stroke="var(--ink)" stroke-width="1.6"/>
+        </svg>
+      </div>
+    </figure>
+  </div>
+</header>
+
+<section id="about" class="pad">
+  <div class="wrap">
+    <h2>Research interests</h2>
+    <div class="int">
+      <div><h3>Brain–computer interfaces</h3><p>EEG-based decoding of brain states, including selective auditory attention decoding from multichannel EEG.</p></div>
+      <div><h3>Biomedical signal processing</h3><p>ECG and EEG preprocessing, spectral and connectivity features, and sleep apnea detection from single-lead ECG.</p></div>
+      <div><h3>Efficient and explainable AI</h3><p>Ultra-lightweight CNNs and temporal convolutional networks, external validation and explainability analysis.</p></div>
+      <div><h3>Embedded sensing</h3><p>Analog signal conditioning, ADC interfacing and ESP32-based prototypes for non-invasive measurement.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="publications" class="pad">
+  <div class="wrap">
+    <div>
+      <h2>Publications</h2>
+      <div class="sub">Accepted and under review</div>
+    </div>
+    <div>
+      <div id="pubs"></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="pad">
+  <div class="wrap">
+    <h2>Research projects</h2>
+    <div>
+      <div class="ent">
+        <h3>LiteCorrNet: EEG Selective Auditory Attention Decoding</h3><span class="dt">2026 – present</span>
+        <div class="org">Ongoing · manuscript in preparation for ECCE 2027</div>
+        <ul><li>Designing an original model for auditory attention decoding on the KU Leuven AV-GC-AAD EEG dataset, benchmarked against AADNet.</li></ul>
+      </div>
+      <div class="ent">
+        <h3>Non-Invasive Blood Glucose Estimation via Optical Sensing</h3><span class="dt">2026</span>
+        <div class="org">Team project · prototype built and showcased</div>
+        <ul><li>Designed and built the sensing circuit: RGB LEDs, photodiode, amplifier and filter stages, and an ESP32 microcontroller.</li><li>Trained a machine learning model to estimate blood glucose without a blood sample.</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="pad">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div>
+      <div class="ent">
+        <h3>B.Sc. in Electronics &amp; Telecommunication Engineering</h3><span class="dt">2024 – present</span>
+        <div class="org">Chittagong University of Engineering &amp; Technology (CUET), Chattogram, Bangladesh</div>
+        <ul><li>CGPA 3.58 / 4.00 after 3 of 8 semesters (4th-semester results pending)</li><li>Expected graduation: 2028</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="pad">
+  <div class="wrap">
+    <h2>Experience &amp; leadership</h2>
+    <div>
+      <div class="ent"><h3>Campus Correspondent</h3><span class="dt">2026 – present</span><div class="org">Dainik Azadi, national daily newspaper · Chattogram</div><ul><li>Report news and events from CUET for publication.</li></ul></div>
+      <div class="ent"><h3>Executive Member</h3><span class="dt">2026 – present</span><div class="org">CUET Journalist Association</div></div>
+      <div class="ent"><h3>General Member</h3><span class="dt">2025 – present</span><div class="org">IEEE CUET Student Branch</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="pad">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <dl id="sk"></dl>
+  </div>
+</section>
+
+<section id="contact" class="pad">
+  <div class="wrap">
+    <div>
+      <h2>Contact</h2>
+      <div class="sub">Open to research collaborations, internships and graduate study opportunities.</div>
+    </div>
+    <ul class="cl">
+      <li><span>Email</span><a href="mailto:u2308002@student.cuet.ac.bd">u2308002@student.cuet.ac.bd</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/sabbir-hossain001">linkedin.com/in/sabbir-hossain001</a></li>
+      <li><span>Google Scholar</span><a href="https://scholar.google.com/citations?user=RQjhTwEAAAAJ&amp;hl=en">scholar.google.com</a></li>
+      <li><span>Address</span><em>Department of Electronics &amp; Telecommunication Engineering, CUET, Chattogram, Bangladesh</em></li>
+    </ul>
+  </div>
+</section>
+
+<footer class="pad">
+  <div class="wrap">© 2026 Sabbir Hossain · Last updated December 2026</div>
+</footer>
+
+<script>
+{
+const pubs=[
+ {t:"Rethinking Decision Thresholds for TabPFN in Semiconductor Fault Detection",a:["Sabbir Hossain"],v:"5th International Conference on Robotics, Electrical and Signal Processing Techniques (ICREST 2027), IEEE",s:"Accepted",ok:1},
+ {t:"ULPCNN: An Ultra-Lightweight CNN for Colorectal Histopathology Image Classification with External Validation",a:["Sabbir Hossain","Nafis Rakib"],v:"Computer Methods and Programs in Biomedicine",s:"Submitted October 2026 · under review",l:["SSRN 7669109","https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7669109"]},
+ {t:"Lightweight Multi-Band Temporal Convolutional Network Framework for Sleep Apnea Detection from Single-Lead ECG with Explainability Analysis",a:["Sabbir Hossain","Meherunnesa","Mostafa Arfin","Tanzeem Reza (University of Texas at Austin)"],v:"International Conference on Electrical, Computer and Communication Engineering (ECCE 2027), CUET, IEEE",s:"Submitted 2026 · under review"},
+ {t:"Multi-Scale Feature Extraction Using a Lightweight Parallel CNN for Satellite Image Classification",a:["Sabbir Hossain","Md Saiful Islam"],v:"International Conference on Electrical, Computer and Communication Engineering (ECCE 2027), CUET, IEEE",s:"Submitted 2026 · under review"}
+];
+document.getElementById('pubs').innerHTML=pubs.map((p,i)=>`<div class="pub"><span class="i">[${i+1}]</span><div><h3>${p.t}</h3><div class="au">${p.a.map(x=>x==="Sabbir Hossain"?"<b>"+x+"</b>":x).join(", ")}</div><div class="ve"><i>${p.v}</i>${p.l?` · Preprint: <a href="${p.l[1]}">${p.l[0]}</a>`:""}</div><span class="st${p.ok?" ok":""}">${p.s}</span></div></div>`).join('');
+
+const sk=[
+ ["Programming","Python, C++, MATLAB"],
+ ["Hardware &amp; embedded","ESP32, Arduino IDE, analog signal conditioning, ADC interfacing"],
+ ["Signal processing","DSP, EEG and ECG preprocessing, spectral and connectivity features"],
+ ["Machine learning","Regression, SVM, k-NN, Naive Bayes, Decision Tree, Random Forest, K-Means, PCA"],
+ ["Deep learning","ANN, CNN, RNN, LSTM, GRU, Transformer, GAN"],
+ ["Libraries &amp; tools","TensorFlow, Keras, scikit-learn, NumPy, Pandas, Matplotlib, Seaborn, Google Colab, LaTeX"]
+];
+document.getElementById('sk').innerHTML=sk.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('');
+
+const beat=(x0,b)=>[[0,0],[18,0],[26,-7],[34,0],[44,0],[48,6],[54,-48],[60,16],[66,0],[86,0],[100,-12],[114,0],[150,0]].map(([x,y])=>`${x0+x},${b+y}`).join(' L');
+let d='M20,108';for(let x=20;x<590;x+=150)d+=' L'+beat(x,108);
+document.getElementById('ecg').setAttribute('d',d);
+
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const eeg=(b,a,f)=>{let p='';for(let x=40;x<=590;x+=4){const y=b+Math.sin(x/f)*a*.5+Math.sin(x/(f*.37))*a*.3+(rnd()-.5)*a*.6;p+=(p?' L':'M')+x+','+y.toFixed(1)}return p};
+document.getElementById('e1').setAttribute('d',eeg(212,18,14));
+document.getElementById('e2').setAttribute('d',eeg(258,16,11));
+document.getElementById('e3').setAttribute('d',eeg(304,14,9));
+}
+</script>
+</body>
+</html>
