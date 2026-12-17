@@ -94,6 +94,11 @@ h3{font-size:18px;line-height:1.35}
 @media(max-width:520px){.ent{grid-template-columns:minmax(0,1fr)}.ent .dt{grid-row:2}}
 
 .cw{grid-column:1/-1;margin-top:14px}.cw h4{font-size:15px;font-weight:600;margin:0 0 6px}.cw p{font-size:15px;color:var(--mute);margin:0 0 6px}.cw b{color:var(--ink);font-weight:600}
+.skg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px}
+@media(max-width:620px){.skg{grid-template-columns:minmax(0,1fr)}}
+.skg h3{font-size:16px;padding-bottom:8px;margin-bottom:10px;border-bottom:1px solid var(--rule)}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.chips li{font-size:14px;padding:3px 10px;border:1px solid var(--rule);border-radius:3px;background:var(--soft)}
 dl{margin:0;display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:0}
 dt,dd{padding:11px 0;border-top:1px solid var(--rule);margin:0}
 dt:first-of-type,dd:first-of-type{border-top:0;padding-top:0}
@@ -268,15 +273,20 @@ footer{padding-block:24px;font-size:14px;color:var(--mute)}
 
 <section id="skills" class="pad">
   <div class="wrap">
-    <h2>Skills</h2>
-    <dl id="sk">
-      <dt>Programming</dt><dd>Python, C++, MATLAB</dd>
-      <dt>Hardware &amp; embedded</dt><dd>ESP32, Arduino IDE, analog signal conditioning, ADC interfacing</dd>
-      <dt>Signal processing</dt><dd>DSP, EEG and ECG preprocessing, spectral and connectivity features</dd>
-      <dt>Machine learning</dt><dd>Regression, SVM, k-NN, Naive Bayes, Decision Tree, Random Forest, K-Means, PCA</dd>
-      <dt>Deep learning</dt><dd>ANN, CNN, RNN, LSTM, GRU, Transformer, GAN</dd>
-      <dt>Libraries &amp; tools</dt><dd>TensorFlow, Keras, scikit-learn, NumPy, Pandas, Matplotlib, Seaborn, Google Colab, LaTeX</dd>
-    </dl>
+    <div>
+      <h2>Technical skills</h2>
+      <div class="sub">Tools and methods I use in machine learning and biomedical research.</div>
+    </div>
+    <div class="skg" id="sk">
+      <div><h3>Programming</h3><ul class="chips"><li>Python</li><li>C</li><li>C++</li><li>MATLAB</li></ul></div>
+      <div><h3>AI &amp; deep learning</h3><ul class="chips"><li>TensorFlow</li><li>Keras</li><li>scikit-learn</li><li>CNN</li><li>RNN, LSTM, GRU</li><li>Transformer</li><li>GAN</li><li>Transfer learning</li><li>Data augmentation</li><li>Model optimization</li></ul></div>
+      <div><h3>Signal processing &amp; BCI</h3><ul class="chips"><li>EEG signal processing</li><li>ECG signal processing</li><li>DSP</li><li>Time-frequency analysis</li><li>Spectral and connectivity features</li><li>Brain–computer interfaces</li></ul></div>
+      <div><h3>Computer vision</h3><ul class="chips"><li>Image classification</li><li>Medical image analysis</li><li>Histopathology images</li><li>Satellite image classification</li></ul></div>
+      <div><h3>Research &amp; evaluation</h3><ul class="chips"><li>Cross-validation</li><li>Ablation studies</li><li>External validation</li><li>Explainability analysis (XAI)</li></ul></div>
+      <div><h3>Classical machine learning</h3><ul class="chips"><li>SVM</li><li>k-NN</li><li>Naive Bayes</li><li>Decision Tree</li><li>Random Forest</li><li>K-Means</li><li>PCA</li><li>Regression</li></ul></div>
+      <div><h3>Hardware &amp; embedded</h3><ul class="chips"><li>ESP32</li><li>Arduino IDE</li><li>Analog signal conditioning</li><li>ADC interfacing</li></ul></div>
+      <div><h3>Tools</h3><ul class="chips"><li>Google Colab</li><li>Jupyter Notebook</li><li>NumPy</li><li>Pandas</li><li>Matplotlib</li><li>Seaborn</li><li>LaTeX</li></ul></div>
+    </div>
   </div>
 </section>
 
