@@ -94,9 +94,10 @@ h3{font-size:18px;line-height:1.35}
 @media(max-width:520px){.ent{grid-template-columns:minmax(0,1fr)}.ent .dt{grid-row:2}}
 
 .cw{grid-column:1/-1;margin-top:14px}.cw h4{font-size:15px;font-weight:600;margin:0 0 6px}.cw p{font-size:15px;color:var(--mute);margin:0 0 6px}.cw b{color:var(--ink);font-weight:600}
-.skg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px}
-@media(max-width:620px){.skg{grid-template-columns:minmax(0,1fr)}}
-.skg h3{font-size:16px;padding-bottom:8px;margin-bottom:10px;border-bottom:1px solid var(--rule)}
+.skg>div{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:8px 24px;align-items:start;padding-block:14px;border-top:1px solid var(--rule)}
+.skg>div:first-child{border-top:0;padding-top:0}
+.skg h3{font-size:16px;line-height:1.3;padding-top:4px}
+@media(max-width:620px){.skg>div{grid-template-columns:minmax(0,1fr)}.skg h3{padding-top:0}}
 .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .chips li{font-size:14px;padding:3px 10px;border:1px solid var(--rule);border-radius:3px;background:var(--soft)}
 dl{margin:0;display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:0}
@@ -144,8 +145,6 @@ footer{padding-block:24px;font-size:14px;color:var(--mute)}
         <a class="btn p" href="mailto:u2308002@student.cuet.ac.bd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
         <a class="btn" href="https://www.linkedin.com/in/sabbir-hossain001"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>LinkedIn</a>
         <a class="btn" href="https://scholar.google.com/citations?user=RQjhTwEAAAAJ&amp;hl=en"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1 10l11 7 9-5.73V17h2v-7z"/><path d="M5 13.2V17c0 1.66 3.13 3 7 3s7-1.34 7-3v-3.8l-7 4.46z"/></svg>Google Scholar</a>
-        <a class="btn" href="https://orcid.org/0009-0008-9945-8957"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#a6ce39"/><text x="12" y="16.2" text-anchor="middle" font-size="11" font-weight="700" font-family="Arial,sans-serif" fill="#fff">iD</text></svg>ORCID</a>
-        <a class="btn" href="https://github.com/Sabbir-Hossain23"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>GitHub</a>
       </div>
     </div>
     <figure>
@@ -300,8 +299,6 @@ footer{padding-block:24px;font-size:14px;color:var(--mute)}
       <li><span>Email</span><a href="mailto:u2308002@student.cuet.ac.bd">u2308002@student.cuet.ac.bd</a></li>
       <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/sabbir-hossain001">linkedin.com/in/sabbir-hossain001</a></li>
       <li><span>Google Scholar</span><a href="https://scholar.google.com/citations?user=RQjhTwEAAAAJ&amp;hl=en">scholar.google.com</a></li>
-      <li><span>ORCID</span><a href="https://orcid.org/0009-0008-9945-8957">0009-0008-9945-8957</a></li>
-      <li><span>GitHub</span><a href="https://github.com/Sabbir-Hossain23">github.com/Sabbir-Hossain23</a></li>
       <li><span>Address</span><em>Department of Electronics &amp; Telecommunication Engineering, CUET, Chattogram, Bangladesh</em></li>
     </ul>
   </div>
